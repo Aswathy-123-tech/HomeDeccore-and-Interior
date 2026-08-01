@@ -4,8 +4,9 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faPen } from "@fortawesome/free-solid-svg-icons";
 import { faHeart as faSolidHeart } from "@fortawesome/free-solid-svg-icons";
 import { faHeart as faRegularHeart } from "@fortawesome/free-regular-svg-icons";
-import UserSideBar from "./component/UserSideBar";
 import { serverUrl } from "../services/serverUrl";
+import UserSideBar from "./component/UserSidebar";
+
 import {
   getFavoriteApi,
   removeFavoriteApi,

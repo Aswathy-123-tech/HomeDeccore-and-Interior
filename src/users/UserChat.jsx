@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faImage, faPaperPlane } from "@fortawesome/free-solid-svg-icons";
 // import { io } from "socket.io-client";
 import { serverUrl } from "../services/serverUrl";
-import UserSideBar from "./component/UserSideBar";
+import UserSideBar from "./component/UserSidebar";
 
 // ✅ Logged-in user's email
 // const USER_EMAIL = localStorage.getItem("email") || "testuser@gmail.com";
@@ -103,8 +103,7 @@ const UserChat = () => {
   return (
     <div className="flex min-h-screen bg-gray-100">
       {/* Sidebar */}
-      <UserSideBar />
-
+<UserSideBar/>
       {/* Chat Area */}
       <div className="flex flex-col flex-1">
         {/* Header */}

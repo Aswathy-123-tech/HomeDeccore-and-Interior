@@ -370,7 +370,7 @@ const PriceEstimator = () => {
               </h3>
             </div>
 
-            <div className="flex justify-between mt-8">
+            {/* <div className="flex justify-between mt-8">
               <button
                 onClick={() => { setStep(1);
 
@@ -378,7 +378,7 @@ const PriceEstimator = () => {
               <div className="space-x-3">
                 <button onClick={contactDesigner} className="bg-amber-800 text-white px-6 py-2 rounded">Contact Designer</button>
               </div>
-            </div>
+            </div> */}
           </>
         )}
 
